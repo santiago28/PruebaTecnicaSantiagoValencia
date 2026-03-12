@@ -1,0 +1,30 @@
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.deps.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Domain.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Domain.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.csproj.AssemblyReference.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.AssemblyInfoInputs.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.AssemblyInfo.cs
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.csproj.CoreCompileInputs.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.8E6015AF.Up2Date
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/refint/Valhalla.Application.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/ref/Valhalla.Application.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/refint/Valhalla.Application.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.deps.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Application.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Domain.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/bin/Debug/net9.0/Valhalla.Domain.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.csproj.AssemblyReference.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.AssemblyInfoInputs.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.AssemblyInfo.cs
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.Application.csproj.CoreCompileInputs.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/Valhalla.8E6015AF.Up2Date
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/obj/Debug/net9.0/ref/Valhalla.Application.dll

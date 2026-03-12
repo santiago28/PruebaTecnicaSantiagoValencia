@@ -1,0 +1,172 @@
+@page "/vikings/new"
+@page "/vikings/edit/{Id:guid}"
+@using Valhalla.BlazorWasm.Models
+@using Valhalla.BlazorWasm.Services
+@using Valhalla.BlazorWasm.Shared
+@inject VikingApiService ApiService
+@inject VikingStateService StateService
+@inject NavigationManager NavManager
+
+<PageTitle>@(IsEditMode ? "Editar Vikingo" : "Nuevo Vikingo") - Valhalla</PageTitle>
+
+<div class="row justify-content-center">
+    <div class="col-12 col-lg-7">
+        <div class="d-flex align-items-center mb-4">
+            <button class="btn btn-outline-secondary btn-sm me-3" @onclick="GoBack">
+                ← Volver
+            </button>
+            <div>
+                <h2 class="mb-0">@(IsEditMode ? "⚔️ Actualizar Guerrero" : "⚔️ Registrar Nuevo Guerrero")</h2>
+                <p class="text-muted mb-0 small">@(IsEditMode ? "Modifica los atributos del vikingo" : "Agrega un nuevo guerrero al registro de Valhalla")</p>
+            </div>
+        </div>
+
+        <ErrorAlert Message="@errorMessage" OnDismiss="() => errorMessage = null" />
+
+        @if (isLoading)
+        {
+            <div class="text-center py-4">
+                <div class="spinner-border text-primary" role="status"></div>
+            </div>
+        }
+        else
+        {
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+                    <EditForm Model="@formModel" OnValidSubmit="HandleSubmit">
+                        <DataAnnotationsValidator />
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Nombre del Guerrero <span class="text-danger">*</span></label>
+                            <InputText class="form-control" @bind-Value="formModel.Name" placeholder="Ej: Erik el Rojo" />
+                            <ValidationMessage For="() => formModel.Name" class="text-danger small" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Batallas Ganadas</label>
+                            <InputNumber class="form-control" @bind-Value="formModel.BattlesWon" min="0" max="10000" />
+                            <ValidationMessage For="() => formModel.BattlesWon" class="text-danger small" />
+                            <div class="form-text">Número de victorias en combate</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Arma Favorita <span class="text-danger">*</span></label>
+                            <InputSelect class="form-select" @bind-Value="formModel.FavoriteWeapon">
+                                <option value="1">Hacha</option>
+                                <option value="2">Espada</option>
+                                <option value="3">Martillo</option>
+                                <option value="4">Lanza</option>
+                                <option value="5">Escudo</option>
+                            </InputSelect>
+                            <ValidationMessage For="() => formModel.FavoriteWeapon" class="text-danger small" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Nivel de Honor <span class="text-danger">*</span></label>
+                            <InputSelect class="form-select" @bind-Value="formModel.HonorLevel">
+                                <option value="1">Bajo</option>
+                                <option value="2">Medio</option>
+                                <option value="3">Alto</option>
+                            </InputSelect>
+                            <ValidationMessage For="() => formModel.HonorLevel" class="text-danger small" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Causa de Muerte Gloriosa <span class="text-danger">*</span></label>
+                            <InputSelect class="form-select" @bind-Value="formModel.GloriousDeath">
+                                <option value="1">Batalla en campo abierto</option>
+                                <option value="2">Duelo uno contra uno</option>
+                                <option value="3">Protegiendo su aldea</option>
+                            </InputSelect>
+                            <ValidationMessage For="() => formModel.GloriousDeath" class="text-danger small" />
+                        </div>
+
+                        <ValidationSummary class="text-danger" />
+
+                        <div class="d-flex gap-2 justify-content-end">
+                            <button type="button" class="btn btn-outline-secondary" @onclick="GoBack" disabled="@isSaving">
+                                Cancelar
+                            </button>
+                            <button type="submit" class="btn btn-primary px-4" disabled="@isSaving">
+                                @if (isSaving)
+                                {
+                                    <span class="spinner-border spinner-border-sm me-1"></span>
+                                }
+                                @(IsEditMode ? "Actualizar" : "Registrar")
+                            </button>
+                        </div>
+                    </EditForm>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter] public Guid? Id { get; set; }
+
+    private VikingFormModel formModel = new();
+    private bool isLoading = false;
+    private bool isSaving = false;
+    private string? errorMessage;
+
+    private bool IsEditMode => Id.HasValue && Id.Value != Guid.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (IsEditMode)
+        {
+            isLoading = true;
+            var (viking, error) = await ApiService.GetByIdAsync(Id!.Value);
+            if (error is not null)
+            {
+                errorMessage = error;
+            }
+            else if (viking is not null)
+            {
+                formModel = new VikingFormModel
+                {
+                    Name = viking.Name,
+                    BattlesWon = viking.BattlesWon,
+                    FavoriteWeapon = viking.FavoriteWeapon,
+                    HonorLevel = viking.HonorLevel,
+                    GloriousDeath = viking.GloriousDeath
+                };
+            }
+            isLoading = false;
+        }
+    }
+
+    private async Task HandleSubmit()
+    {
+        isSaving = true;
+        errorMessage = null;
+
+        if (IsEditMode)
+        {
+            var (updated, error) = await ApiService.UpdateAsync(Id!.Value, formModel);
+            if (error is not null)
+                errorMessage = error;
+            else if (updated is not null)
+            {
+                StateService.AddOrUpdateViking(updated);
+                NavManager.NavigateTo("/vikings");
+            }
+        }
+        else
+        {
+            var (created, error) = await ApiService.CreateAsync(formModel);
+            if (error is not null)
+                errorMessage = error;
+            else if (created is not null)
+            {
+                StateService.AddOrUpdateViking(created);
+                NavManager.NavigateTo("/vikings");
+            }
+        }
+
+        isSaving = false;
+    }
+
+    private void GoBack() => NavManager.NavigateTo("/vikings");
+}

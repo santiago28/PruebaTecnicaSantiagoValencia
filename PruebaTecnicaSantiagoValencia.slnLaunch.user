@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "src\\Valhalla.API\\Valhalla.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Valhalla.BlazorWasm\\Valhalla.BlazorWasm.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

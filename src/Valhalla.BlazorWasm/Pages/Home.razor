@@ -1,0 +1,17 @@
+@page "/"
+@inject NavigationManager NavManager
+
+<PageTitle>Valhalla - Sistema de Guerreros</PageTitle>
+
+<div class="text-center py-5">
+    <div class="display-1 mb-3">⚔️</div>
+    <h1 class="display-5 fw-bold">Bienvenido al Registro de Valhalla</h1>
+    <p class="lead text-muted">Gestiona los guerreros vikingos que aspiran a sentarse en el banquete eterno.</p>
+    <button class="btn btn-primary btn-lg mt-3" @onclick="GoToVikings">
+        Entrar al Salón de Guerreros
+    </button>
+</div>
+
+@code {
+    private void GoToVikings() => NavManager.NavigateTo("/vikings");
+}

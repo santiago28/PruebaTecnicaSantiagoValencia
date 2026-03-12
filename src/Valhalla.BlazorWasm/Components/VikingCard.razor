@@ -1,0 +1,82 @@
+@using Valhalla.BlazorWasm.Models
+
+<div class="card h-100 shadow-sm viking-card @(Viking.IsReadyForValhalla ? "border-warning" : "")">
+    <div class="card-header d-flex justify-content-between align-items-center @GetHeaderClass()">
+        <h6 class="mb-0 text-white fw-bold">@Viking.Name</h6>
+        <span class="badge bg-light text-dark">@Viking.WarriorClassName</span>
+    </div>
+    <div class="card-body">
+        <div class="row g-2 small">
+            <div class="col-6">
+                <div class="stat-item">
+                    <span class="text-muted">Batallas ganadas</span>
+                    <strong class="d-block">@Viking.BattlesWon</strong>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="stat-item">
+                    <span class="text-muted">Arma favorita</span>
+                    <strong class="d-block">@Viking.FavoriteWeaponName</strong>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="stat-item">
+                    <span class="text-muted">Honor</span>
+                    <strong class="d-block">@Viking.HonorLevelName</strong>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="stat-item">
+                    <span class="text-muted">Muerte gloriosa</span>
+                    <strong class="d-block" style="font-size:0.75rem;">@Viking.GloriousDeathName</strong>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-2" />
+
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <span class="text-muted small">Valhalla Points</span>
+                <div class="fw-bold fs-5 @(Viking.IsReadyForValhalla ? "text-warning" : "text-primary")">
+                    @Viking.ValhallaPoints
+                </div>
+            </div>
+            @if (Viking.IsReadyForValhalla)
+            {
+                <span class="badge bg-warning text-dark">
+                    ⚔️ Valhalla
+                </span>
+            }
+        </div>
+
+        @if (Viking.IsReadyForValhalla)
+        {
+            <div class="alert alert-warning py-1 px-2 mt-2 mb-0 small fw-bold">
+                @Viking.ValhallaMessage
+            </div>
+        }
+    </div>
+    <div class="card-footer bg-transparent d-flex gap-2">
+        <button class="btn btn-sm btn-outline-primary flex-grow-1" @onclick="() => OnEdit.InvokeAsync(Viking.Id)">
+            Editar
+        </button>
+        <button class="btn btn-sm btn-outline-danger flex-grow-1" @onclick="() => OnDelete.InvokeAsync(Viking.Id)">
+            Eliminar
+        </button>
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public VikingDto Viking { get; set; } = default!;
+    [Parameter] public EventCallback<Guid> OnEdit { get; set; }
+    [Parameter] public EventCallback<Guid> OnDelete { get; set; }
+
+    private string GetHeaderClass() => Viking.WarriorClass switch
+    {
+        1 => "bg-danger",
+        2 => "bg-success",
+        3 => "bg-primary",
+        _ => "bg-secondary"
+    };
+}

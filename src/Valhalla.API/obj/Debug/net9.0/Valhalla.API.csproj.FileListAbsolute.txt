@@ -1,0 +1,79 @@
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/appsettings.Development.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/appsettings.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.staticwebassets.endpoints.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.exe
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.deps.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.runtimeconfig.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Application.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Domain.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Infrastructure.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Application.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Infrastructure.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Domain.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.csproj.AssemblyReference.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rpswa.dswa.cache.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.AssemblyInfoInputs.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.AssemblyInfo.cs
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.csproj.CoreCompileInputs.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.MvcApplicationPartsAssemblyInfo.cs
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjimswa.dswa.cache.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/scopedcss/bundle/Valhalla.API.styles.css
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.json.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.development.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.4CEB9BC0.Up2Date
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/refint/Valhalla.API.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.pdb
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.genruntimeconfig.cache
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/ref/Valhalla.API.dll
+C:/Users/elkar/Documents/Pruebas concepto/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.upToDateCheck.txt
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/appsettings.Development.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/appsettings.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.staticwebassets.endpoints.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.deps.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.runtimeconfig.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.API.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Application.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Domain.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Infrastructure.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Application.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Infrastructure.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/bin/Debug/net9.0/Valhalla.Domain.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.csproj.AssemblyReference.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.AssemblyInfoInputs.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.AssemblyInfo.cs
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.csproj.CoreCompileInputs.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/scopedcss/bundle/Valhalla.API.styles.css
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.development.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.4CEB9BC0.Up2Date
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/refint/Valhalla.API.dll
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.pdb
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/Valhalla.API.genruntimeconfig.cache
+/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/obj/Debug/net9.0/ref/Valhalla.API.dll

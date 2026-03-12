@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "TmONkCyvhq0=",
+  "success": true,
+  "projectFilePath": "/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.API/Valhalla.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/santiagovalencia/.nuget/packages/microsoft.aspnetcore.openapi/9.0.10/microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "/Users/santiagovalencia/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.4/microsoft.extensions.dependencyinjection.abstractions.10.0.4.nupkg.sha512",
+    "/Users/santiagovalencia/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

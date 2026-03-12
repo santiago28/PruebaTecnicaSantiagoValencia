@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TJubi1Nferk=",
+  "success": true,
+  "projectFilePath": "/Users/santiagovalencia/Projects/PruebaTecnica/PruebaTecnicaSantiagoValencia/src/Valhalla.Application/Valhalla.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/santiagovalencia/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.4/microsoft.extensions.dependencyinjection.abstractions.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
